@@ -109,7 +109,7 @@ Hostx64\x64\cl.exe
 ### Clone AimIO:
 
 ```
-cd C:\COMMS\com_meas\external
+cd C:\MLCUT\ml_cut\external
 git clone https://github.com/Numerics88/AimIO.git
 ```
 
@@ -168,36 +168,34 @@ cmake --build build-rel
 
 Single:
 ```
-.\com_meas image1.aim image2.aim -o out.csv
+.\ml_cut image.aim -o out.csv
 ```
 
 Expected output:
 ```
-The distance between the center of masses is : 4.65537
-The inclination with respect to x: 134.91 y: 73.6584 z: 49.4602
+Cut position : 159
 ```
 
 Batch:
 ```
-.\com_meas config.txt -o out.csv
+.\ml_cut config.txt -o out.csv
 ```
 
 Sample config.txt
 ```
-C:\COMMS\Test Project\Input
-r0000002_t_sub_taln.aim r0000002_f_sub_taln.aim
-r0000003_t_sub_taln.aim r0000003_f_sub_taln.aim
-r0000004_t_sub_taln.aim r0000004_f_sub_taln.aim
+C:\MLCUT\Test Project\Input
+r0000002_t_sub_taln.aim
+r0000002_f_sub_faln.aim
+r0000003_t_sub_taln.aim
+r0000003_f_sub_faln.aim
 ```
 
 Expected output:
 ```
-Base directory: C:\COMMS\Test Project\Input
-Pairs: 3
+Base directory: C:\MLCUT\Test Project\Input
+Files: 3
 Done. Failures: 0
 ```
-
-
 
 ---
 
